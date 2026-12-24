@@ -1,6 +1,99 @@
-Version 6.5
-Date 2025-12-24
-Open SSL symbol conflict issue resolved
+Version 6.9.2
+Date 2026-11-27
+- updated license manager 2026.10.392
+- updated decoder 2026.9.11071
+- AR-Tracker integration
+
+Version 6.8.5
+Date 2026-11-27
+- Added enableDebugImage API for image caching for last processed and last decoded image
+
+Date 2026-10-05
+- Windowing Plugin changes on orientation change
+- iOS 27 preview component orientation and status bar orientation deprecated API fix
+
+Version 6.8.3
+Date 2026-09-10
+- Issue fix in windowing plugin
+
+Version 6.7.2
+Date 2026-07-03
+- Updates for Staging server
+
+Version 6.7.1
+Date 2026-06-24
+- CloudAPI Issue Fixes
+
+Version 6.7.0
+Date 2026-06-04
+- Added CloudAPI module enabling sending images to cloud for analysis
+- Updated LM to Version 2026.05.390 enabling License Model Checks
+
+Version 6.6.1
+Date 2026-04-20
+- Updated license manager to 2026.04.388
+- Fixed Crash issue in Camera Manager
+
+Version 6.6.0
+Date 2026-02-25
+- Cyrillic character support for DL library.
+- OCR Image API for full preview and Template OCR
+- License manager update to 2026.02.386
+
+Version 6.5.0
+Date 2025-11-20
+- Multiple Preview Select
+- Multiple Search And Find
+- Automatic Flash Light Control
+- Pinch to Zoom
+- Front Camera Support
+- Updated license manager version 2025.11.387
+- Added new APIs to set and get Anonymous Mode
+
+Version 6.4.0
+Date 2025-09-25
+- DL age verfication changes to send data on callback ios
+- Batch scan asynchronous data handling
+- Camera issue fixed. AVSession Active only when camera is being used
+- Decoder version 2025.7.11059
+- Updated license manager version 2025.10.386
+
+Version 6.3.3
+Date 2025-05-15
+- Master List Scan Implementation
+- Issue Fixes
+- Decoder version 2025.03.11057
+
+Version 6.3.2
+Date 2025-04-08
+- Preview Count Plugin Implementation
+
+Version 6.3.1
+Date 2025-04-04
+- Batch Scan Enhancement(Inventory Count Feature)
+
+Version 6.2.4
+Date 2025-01-21
+- Regional OCR issues fixes
+- Updated license manager version 2025.02.380
+
+Version 6.2.3
+Date 2024-12-19
+- MLROI/Undecoded barcode Implementation
+- WINDOWING AND CENTERING enums of type WindowMode in WindowingPlugin has been renamed to WINDOWINGMODE and CENTERINGMODE
+- OCR_PASSPORT in OCRActiveTemplate has been renamed to OCR_PASSPORT_TEMPLATE
+- Issue Fixes
+
+Version 6.2.2
+Date 2024-12-11
+- Issue Fixes
+
+Version 6.2.1
+Date 2024-11-29
+- Added Multiple ROI
+- Issue Fixes
+- Decoder version 2024.10.11055
+- Updated license manager version 2024.11.378
 
 Version 6.0.11
 Date 2024-10-09
